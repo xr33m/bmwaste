@@ -1,0 +1,5 @@
+/* PENSDAY type system for B.M Waste: Charter (Charis SIL web cut) for display, Inter for text. Self-hosted, latin. */
+@font-face { font-family: "Charis SIL"; font-style: normal; font-weight: 400; font-display: swap; src: url(charis-sil-400-latin.woff2) format("woff2"); }
+@font-face { font-family: "Charis SIL"; font-style: italic; font-weight: 400; font-display: swap; src: url(charis-sil-400i-latin.woff2) format("woff2"); }
+@font-face { font-family: "Charis SIL"; font-style: normal; font-weight: 700; font-display: swap; src: url(charis-sil-700-latin.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(inter-latin-var.woff2) format("woff2"); }
